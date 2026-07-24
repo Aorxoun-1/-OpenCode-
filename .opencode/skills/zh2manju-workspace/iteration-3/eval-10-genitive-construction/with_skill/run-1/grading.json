@@ -1,0 +1,28 @@
+﻿{
+    "skill_present":  true,
+    "expectations":  [
+                         {
+                             "evidence":  "Output: mini gucu",
+                             "text":  "Contains \u0027mini\u0027 (我的)",
+                             "passed":  true
+                         },
+                         {
+                             "evidence":  "Output: mini gucu",
+                             "text":  "Contains \u0027gucu\u0027 (朋友)",
+                             "passed":  true
+                         },
+                         {
+                             "evidence":  "All characters correct",
+                             "text":  "Uses Möllendorff transcription",
+                             "passed":  true
+                         }
+                     ],
+    "run_id":  "eval-10-genitive-construction-with_skill",
+    "summary":  {
+                    "pass_rate":  1,
+                    "total":  3,
+                    "failed":  0,
+                    "passed":  3
+                },
+    "eval_name":  "eval-10-genitive-construction"
+}

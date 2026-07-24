@@ -1,0 +1,28 @@
+{
+  "run_id": "eval-2-question-prefix-with-particle-without_skill",
+  "skill_present": false,
+  "eval_name": "eval-2-question-prefix-with-particle",
+  "summary": {
+    "pass_rate": 1.0,
+    "passed": 3,
+    "failed": 0,
+    "total": 3
+  },
+  "expectations": [
+    {
+      "text": "no-unnecessary-inu: 疑问句不加 inu",
+      "passed": true,
+      "evidence": "输出 si tacisio 无 inu"
+    },
+    {
+      "text": "correct-o-particle: -o 直接附词干",
+      "passed": true,
+      "evidence": "tacisio 正确连写"
+    },
+    {
+      "text": "sov-word-order: SOV 语序",
+      "passed": true,
+      "evidence": "si + tacisio SOV"
+    }
+  ]
+}

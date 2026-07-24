@@ -1,0 +1,33 @@
+﻿{
+    "skill_present":  true,
+    "expectations":  [
+                         {
+                             "evidence":  "Output: hūlaha (-ha past tense)",
+                             "text":  "Contains \u0027hūlaha\u0027 with past tense suffix",
+                             "passed":  true
+                         },
+                         {
+                             "evidence":  "Output: bithe",
+                             "text":  "Contains \u0027bithe\u0027 (书)",
+                             "passed":  true
+                         },
+                         {
+                             "evidence":  "Output starts with bi",
+                             "text":  "Contains \u0027bi\u0027 (我)",
+                             "passed":  true
+                         },
+                         {
+                             "evidence":  "Uses hūlaha (ū)",
+                             "text":  "Uses Möllendorff transcription",
+                             "passed":  true
+                         }
+                     ],
+    "run_id":  "eval-11-past-tense-with_skill",
+    "summary":  {
+                    "pass_rate":  1,
+                    "total":  4,
+                    "failed":  0,
+                    "passed":  4
+                },
+    "eval_name":  "eval-11-past-tense"
+}

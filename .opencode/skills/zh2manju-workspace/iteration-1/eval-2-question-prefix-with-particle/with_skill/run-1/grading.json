@@ -1,0 +1,28 @@
+{
+  "run_id": "eval-2-question-prefix-with-particle-with_skill",
+  "skill_present": true,
+  "eval_name": "question-prefix-with-particle",
+  "expectations": [
+    {
+      "text": "no-unnecessary-inu: 疑问句中不加 inu",
+      "passed": false,
+      "evidence": "输出 si tacisi inuo 包含 inu，疑问句-o应直接附在tacisi后为 tacisio"
+    },
+    {
+      "text": "correct-o-particle: -o 疑问小词直接附词干：tacisio",
+      "passed": false,
+      "evidence": "输出 inuo 而非 tacisio，-o 错误地附在了 inu 而非 tacisi 上"
+    },
+    {
+      "text": "sov-word-order: SOV 语序",
+      "passed": true,
+      "evidence": "si (S) + tacisi (O) + inuo (V)，符合SOV"
+    }
+  ],
+  "summary": {
+    "pass_rate": 0.3333333333333333,
+    "passed": 1,
+    "failed": 2,
+    "total": 3
+  }
+}

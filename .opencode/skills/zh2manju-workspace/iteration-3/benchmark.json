@@ -1,0 +1,301 @@
+﻿{
+    "notes":  [
+                  "16 test cases covering greetings, questions, tech vocabulary, daily life, negation, genitive, past tense, instrumental, numerals, locative, negative questions, and compound sentences",
+                  "Eval 8 (question-tech) had 1 failing assertion: -o attached to bi (bio) instead of taci- stem",
+                  "Overall pass rate: 98.28% (57/58 assertions passed)",
+                  "Skill is manual-only; no without_skill baseline comparison available"
+              ],
+    "runs":  [
+                 {
+                     "eval_id":  1,
+                     "result":  {
+                                    "passed":  3,
+                                    "failed":  0,
+                                    "total":  3,
+                                    "pass_rate":  1,
+                                    "errors":  0,
+                                    "tokens":  0,
+                                    "time_seconds":  0
+                                },
+                     "configuration":  "with_skill",
+                     "eval_name":  "basic-greeting",
+                     "run_number":  1
+                 },
+                 {
+                     "eval_id":  2,
+                     "result":  {
+                                    "passed":  3,
+                                    "failed":  0,
+                                    "total":  3,
+                                    "pass_rate":  1,
+                                    "errors":  0,
+                                    "tokens":  0,
+                                    "time_seconds":  0
+                                },
+                     "configuration":  "with_skill",
+                     "eval_name":  "question-prefix-with-particle",
+                     "run_number":  1
+                 },
+                 {
+                     "eval_id":  3,
+                     "result":  {
+                                    "passed":  4,
+                                    "failed":  0,
+                                    "total":  4,
+                                    "pass_rate":  1,
+                                    "errors":  0,
+                                    "tokens":  0,
+                                    "time_seconds":  0
+                                },
+                     "configuration":  "with_skill",
+                     "eval_name":  "sentence-with-api-lookup",
+                     "run_number":  1
+                 },
+                 {
+                     "eval_id":  4,
+                     "result":  {
+                                    "passed":  3,
+                                    "failed":  0,
+                                    "total":  3,
+                                    "pass_rate":  1,
+                                    "errors":  0,
+                                    "tokens":  0,
+                                    "time_seconds":  0
+                                },
+                     "configuration":  "with_skill",
+                     "eval_name":  "tech-vocabulary-phone",
+                     "run_number":  1
+                 },
+                 {
+                     "eval_id":  5,
+                     "result":  {
+                                    "passed":  4,
+                                    "failed":  0,
+                                    "total":  4,
+                                    "pass_rate":  1,
+                                    "errors":  0,
+                                    "tokens":  0,
+                                    "time_seconds":  0
+                                },
+                     "configuration":  "with_skill",
+                     "eval_name":  "tech-vocabulary-software",
+                     "run_number":  1
+                 },
+                 {
+                     "eval_id":  6,
+                     "result":  {
+                                    "passed":  4,
+                                    "failed":  0,
+                                    "total":  4,
+                                    "pass_rate":  1,
+                                    "errors":  0,
+                                    "tokens":  0,
+                                    "time_seconds":  0
+                                },
+                     "configuration":  "with_skill",
+                     "eval_name":  "daily-life-eating",
+                     "run_number":  1
+                 },
+                 {
+                     "eval_id":  7,
+                     "result":  {
+                                    "passed":  3,
+                                    "failed":  0,
+                                    "total":  3,
+                                    "pass_rate":  1,
+                                    "errors":  0,
+                                    "tokens":  0,
+                                    "time_seconds":  0
+                                },
+                     "configuration":  "with_skill",
+                     "eval_name":  "tech-vocabulary-ai",
+                     "run_number":  1
+                 },
+                 {
+                     "eval_id":  8,
+                     "result":  {
+                                    "passed":  3,
+                                    "failed":  1,
+                                    "total":  4,
+                                    "pass_rate":  0.75,
+                                    "errors":  0,
+                                    "tokens":  0,
+                                    "time_seconds":  0
+                                },
+                     "configuration":  "with_skill",
+                     "eval_name":  "question-tech",
+                     "run_number":  1
+                 },
+                 {
+                     "eval_id":  9,
+                     "result":  {
+                                    "passed":  4,
+                                    "failed":  0,
+                                    "total":  4,
+                                    "pass_rate":  1,
+                                    "errors":  0,
+                                    "tokens":  0,
+                                    "time_seconds":  0
+                                },
+                     "configuration":  "with_skill",
+                     "eval_name":  "negation-judgment",
+                     "run_number":  1
+                 },
+                 {
+                     "eval_id":  10,
+                     "result":  {
+                                    "passed":  3,
+                                    "failed":  0,
+                                    "total":  3,
+                                    "pass_rate":  1,
+                                    "errors":  0,
+                                    "tokens":  0,
+                                    "time_seconds":  0
+                                },
+                     "configuration":  "with_skill",
+                     "eval_name":  "genitive-construction",
+                     "run_number":  1
+                 },
+                 {
+                     "eval_id":  11,
+                     "result":  {
+                                    "passed":  4,
+                                    "failed":  0,
+                                    "total":  4,
+                                    "pass_rate":  1,
+                                    "errors":  0,
+                                    "tokens":  0,
+                                    "time_seconds":  0
+                                },
+                     "configuration":  "with_skill",
+                     "eval_name":  "past-tense",
+                     "run_number":  1
+                 },
+                 {
+                     "eval_id":  12,
+                     "result":  {
+                                    "passed":  4,
+                                    "failed":  0,
+                                    "total":  4,
+                                    "pass_rate":  1,
+                                    "errors":  0,
+                                    "tokens":  0,
+                                    "time_seconds":  0
+                                },
+                     "configuration":  "with_skill",
+                     "eval_name":  "instrumental-case",
+                     "run_number":  1
+                 },
+                 {
+                     "eval_id":  13,
+                     "result":  {
+                                    "passed":  3,
+                                    "failed":  0,
+                                    "total":  3,
+                                    "pass_rate":  1,
+                                    "errors":  0,
+                                    "tokens":  0,
+                                    "time_seconds":  0
+                                },
+                     "configuration":  "with_skill",
+                     "eval_name":  "numeral-noun",
+                     "run_number":  1
+                 },
+                 {
+                     "eval_id":  14,
+                     "result":  {
+                                    "passed":  4,
+                                    "failed":  0,
+                                    "total":  4,
+                                    "pass_rate":  1,
+                                    "errors":  0,
+                                    "tokens":  0,
+                                    "time_seconds":  0
+                                },
+                     "configuration":  "with_skill",
+                     "eval_name":  "locative-case",
+                     "run_number":  1
+                 },
+                 {
+                     "eval_id":  15,
+                     "result":  {
+                                    "passed":  4,
+                                    "failed":  0,
+                                    "total":  4,
+                                    "pass_rate":  1,
+                                    "errors":  0,
+                                    "tokens":  0,
+                                    "time_seconds":  0
+                                },
+                     "configuration":  "with_skill",
+                     "eval_name":  "negative-question",
+                     "run_number":  1
+                 },
+                 {
+                     "eval_id":  16,
+                     "result":  {
+                                    "passed":  4,
+                                    "failed":  0,
+                                    "total":  4,
+                                    "pass_rate":  1,
+                                    "errors":  0,
+                                    "tokens":  0,
+                                    "time_seconds":  0
+                                },
+                     "configuration":  "with_skill",
+                     "eval_name":  "compound-tech-sentence",
+                     "run_number":  1
+                 }
+             ],
+    "run_summary":  {
+                        "with_skill":  {
+                                           "pass_rate":  {
+                                                             "stddev":  0.0605,
+                                                             "min":  0.75,
+                                                             "mean":  0.9828,
+                                                             "max":  1
+                                                         },
+                                           "time_seconds":  {
+                                                                "stddev":  0,
+                                                                "min":  0,
+                                                                "mean":  0,
+                                                                "max":  0
+                                                            },
+                                           "tokens":  {
+                                                          "stddev":  0,
+                                                          "min":  0,
+                                                          "mean":  0,
+                                                          "max":  0
+                                                      }
+                                       },
+                        "delta":  {
+                                      "pass_rate":  "N/A (manual-only skill, no baseline)",
+                                      "time_seconds":  "N/A",
+                                      "tokens":  "N/A"
+                                  }
+                    },
+    "metadata":  {
+                     "timestamp":  "2026-07-25T00:49:07.3159401+08:00",
+                     "skill_name":  "zh2manju",
+                     "skill_path":  "C:\\Users\\Administrator\\Desktop\\Manju Gisun\\.opencode\\skills\\zh2manju-workspace\\iteration-3",
+                     "runs_per_configuration":  1,
+                     "evals_run":  [
+                                       1,
+                                       2,
+                                       3,
+                                       4,
+                                       5,
+                                       6,
+                                       7,
+                                       8,
+                                       9,
+                                       10,
+                                       11,
+                                       12,
+                                       13,
+                                       14,
+                                       15,
+                                       16
+                                   ]
+                 }
+}

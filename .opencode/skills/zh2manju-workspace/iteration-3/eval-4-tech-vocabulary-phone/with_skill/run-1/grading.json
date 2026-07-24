@@ -1,0 +1,28 @@
+﻿{
+    "skill_present":  true,
+    "expectations":  [
+                         {
+                             "evidence":  "Output: aššafun",
+                             "text":  "Contains \u0027aššafun\u0027 (手机)",
+                             "passed":  true
+                         },
+                         {
+                             "evidence":  "bi aššafun ni ice donjin be tuwambi",
+                             "text":  "Follows SOV word order",
+                             "passed":  true
+                         },
+                         {
+                             "evidence":  "Uses aššafun (š)",
+                             "text":  "Uses Möllendorff transcription",
+                             "passed":  true
+                         }
+                     ],
+    "run_id":  "eval-4-tech-vocabulary-phone-with_skill",
+    "summary":  {
+                    "pass_rate":  1,
+                    "total":  3,
+                    "failed":  0,
+                    "passed":  3
+                },
+    "eval_name":  "eval-4-tech-vocabulary-phone"
+}

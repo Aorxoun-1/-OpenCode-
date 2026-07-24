@@ -1,0 +1,28 @@
+{
+  "run_id": "eval-2-question-prefix-with-particle-without_skill",
+  "skill_present": false,
+  "eval_name": "question-prefix-with-particle",
+  "expectations": [
+    {
+      "text": "no-unnecessary-inu: 疑问句中不加 inu",
+      "passed": true,
+      "evidence": "输出 Si tacisi o? 未使用 inu"
+    },
+    {
+      "text": "correct-o-particle: -o 疑问小词直接附词干：tacisio",
+      "passed": false,
+      "evidence": "输出 Si tacisi o? 中 -o 与 tacisi 有空格，应为连写 tacisio"
+    },
+    {
+      "text": "sov-word-order: SOV 语序",
+      "passed": true,
+      "evidence": "Si (S) + tacisi (O) + o (疑问标记)，符合SOV"
+    }
+  ],
+  "summary": {
+    "pass_rate": 0.6666666666666666,
+    "passed": 2,
+    "failed": 1,
+    "total": 3
+  }
+}

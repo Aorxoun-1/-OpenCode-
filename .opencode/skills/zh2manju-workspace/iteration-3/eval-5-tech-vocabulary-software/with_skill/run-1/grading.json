@@ -1,0 +1,33 @@
+﻿{
+    "skill_present":  true,
+    "expectations":  [
+                         {
+                             "evidence":  "Output: uhuktun",
+                             "text":  "Contains \u0027uhuktun\u0027 (软件)",
+                             "passed":  true
+                         },
+                         {
+                             "evidence":  "Output: temge",
+                             "text":  "Contains \u0027temge\u0027 (代码)",
+                             "passed":  true
+                         },
+                         {
+                             "evidence":  "bi uhuktun i temge be arame bi",
+                             "text":  "Follows SOV word order",
+                             "passed":  true
+                         },
+                         {
+                             "evidence":  "Uses uhuktun (ū)",
+                             "text":  "Uses Möllendorff transcription",
+                             "passed":  true
+                         }
+                     ],
+    "run_id":  "eval-5-tech-vocabulary-software-with_skill",
+    "summary":  {
+                    "pass_rate":  1,
+                    "total":  4,
+                    "failed":  0,
+                    "passed":  4
+                },
+    "eval_name":  "eval-5-tech-vocabulary-software"
+}

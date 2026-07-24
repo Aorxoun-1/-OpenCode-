@@ -1,0 +1,33 @@
+﻿{
+    "skill_present":  true,
+    "expectations":  [
+                         {
+                             "evidence":  "Output: aššafun de",
+                             "text":  "Contains \u0027aššafun\u0027 with locative de",
+                             "passed":  true
+                         },
+                         {
+                             "evidence":  "Output ends with tacimbi",
+                             "text":  "Contains \u0027tacimbi\u0027 (学习)",
+                             "passed":  true
+                         },
+                         {
+                             "evidence":  "Output: manju gisun be",
+                             "text":  "Contains \u0027manju gisun\u0027 (满语)",
+                             "passed":  true
+                         },
+                         {
+                             "evidence":  "Uses aššafun (š), correct chars",
+                             "text":  "Uses Möllendorff transcription",
+                             "passed":  true
+                         }
+                     ],
+    "run_id":  "eval-16-compound-tech-sentence-with_skill",
+    "summary":  {
+                    "pass_rate":  1,
+                    "total":  4,
+                    "failed":  0,
+                    "passed":  4
+                },
+    "eval_name":  "eval-16-compound-tech-sentence"
+}

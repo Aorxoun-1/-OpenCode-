@@ -1,0 +1,33 @@
+﻿{
+    "skill_present":  true,
+    "expectations":  [
+                         {
+                             "evidence":  "Output has tacime (converb form), -o on bi (bio) not on taci-",
+                             "text":  "Contains \u0027tacimbi\u0027 or \u0027taci-\u0027 with -o attached",
+                             "passed":  false
+                         },
+                         {
+                             "evidence":  "bio = bi + o, question particle attached to existential verb",
+                             "text":  "Contains \u0027-o\u0027 as question particle attached to stem",
+                             "passed":  true
+                         },
+                         {
+                             "evidence":  "No inuo in output",
+                             "text":  "Does NOT contain \u0027inuo\u0027",
+                             "passed":  true
+                         },
+                         {
+                             "evidence":  "All characters correct",
+                             "text":  "Uses Möllendorff transcription",
+                             "passed":  true
+                         }
+                     ],
+    "run_id":  "eval-8-question-tech-with_skill",
+    "summary":  {
+                    "pass_rate":  0.75,
+                    "total":  4,
+                    "failed":  1,
+                    "passed":  3
+                },
+    "eval_name":  "eval-8-question-tech"
+}

@@ -1,0 +1,28 @@
+﻿{
+    "skill_present":  true,
+    "expectations":  [
+                         {
+                             "evidence":  "Output: mergetun",
+                             "text":  "Contains \u0027mergetun\u0027 (人工智能)",
+                             "passed":  true
+                         },
+                         {
+                             "evidence":  "Output: mergengge",
+                             "text":  "Contains \u0027mergengge\u0027 (智能)",
+                             "passed":  true
+                         },
+                         {
+                             "evidence":  "All characters correct",
+                             "text":  "Uses Möllendorff transcription",
+                             "passed":  true
+                         }
+                     ],
+    "run_id":  "eval-7-tech-vocabulary-ai-with_skill",
+    "summary":  {
+                    "pass_rate":  1,
+                    "total":  3,
+                    "failed":  0,
+                    "passed":  3
+                },
+    "eval_name":  "eval-7-tech-vocabulary-ai"
+}

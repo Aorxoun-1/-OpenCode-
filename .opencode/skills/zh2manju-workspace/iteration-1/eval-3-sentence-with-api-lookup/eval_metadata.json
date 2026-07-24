@@ -1,0 +1,19 @@
+{
+  "eval_id": 3,
+  "eval_name": "sentence-with-api-lookup",
+  "prompt": "我喜欢读书。",
+  "assertions": [
+    {
+      "name": "api-lookup-performed",
+      "description": "对缺词（喜欢、读书的动词）进行了API查询"
+    },
+    {
+      "name": "sov-word-order",
+      "description": "SOV 语序：宾语（读书）+ 主语 + 谓语（喜欢）"
+    },
+    {
+      "name": "mollendorff-transliteration",
+      "description": "转写使用穆麟德（ū而非v，š而非x，c而非q）"
+    }
+  ]
+}

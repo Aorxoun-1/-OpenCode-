@@ -1,0 +1,253 @@
+{
+  "metadata": {
+    "skill_name": "zh2manju",
+    "skill_path": "<path/to/skill>",
+    "executor_model": "<model-name>",
+    "analyzer_model": "<model-name>",
+    "timestamp": "2026-07-24T16:14:30Z",
+    "evals_run": [
+      1,
+      2,
+      3
+    ],
+    "runs_per_configuration": 3
+  },
+  "runs": [
+    {
+      "eval_id": 1,
+      "configuration": "with_skill",
+      "run_number": 1,
+      "result": {
+        "pass_rate": 1.0,
+        "passed": 2,
+        "failed": 0,
+        "total": 2,
+        "time_seconds": 4.3,
+        "tokens": 520,
+        "tool_calls": 0,
+        "errors": 0
+      },
+      "expectations": [
+        {
+          "text": "known-vocab-only: \u7ffb\u8bd1\u4ec5\u4f7f\u7528\u7f13\u5b58\u4e2d\u7684\u8bcd\uff0c\u4e0d\u9700API\u67e5\u8bcd",
+          "passed": true,
+          "evidence": "\u4f60\u597d \u5df2\u5728\u7f13\u5b58\u4e2d -> si saiy\u016bn\uff0c\u65e0\u9700API\u67e5\u8bcd"
+        },
+        {
+          "text": "correct-greeting: \u8f93\u51fa\u5e94\u4e3a si saiy\u016bn \u6216\u7b49\u6548\u7684\u6807\u51c6\u6ee1\u8bed\u95ee\u5019",
+          "passed": true,
+          "evidence": "\u8f93\u51fa si saiy\u016bn\uff0c\u4e3a\u6807\u51c6\u6ee1\u8bed\u95ee\u5019"
+        }
+      ],
+      "notes": []
+    },
+    {
+      "eval_id": 2,
+      "configuration": "with_skill",
+      "run_number": 1,
+      "result": {
+        "pass_rate": 0.3333333333333333,
+        "passed": 1,
+        "failed": 2,
+        "total": 3,
+        "time_seconds": 12.3,
+        "tokens": 1240,
+        "tool_calls": 0,
+        "errors": 0
+      },
+      "expectations": [
+        {
+          "text": "no-unnecessary-inu: \u7591\u95ee\u53e5\u4e2d\u4e0d\u52a0 inu",
+          "passed": false,
+          "evidence": "\u8f93\u51fa si tacisi inuo \u5305\u542b inu\uff0c\u7591\u95ee\u53e5-o\u5e94\u76f4\u63a5\u9644\u5728tacisi\u540e\u4e3a tacisio"
+        },
+        {
+          "text": "correct-o-particle: -o \u7591\u95ee\u5c0f\u8bcd\u76f4\u63a5\u9644\u8bcd\u5e72\uff1atacisio",
+          "passed": false,
+          "evidence": "\u8f93\u51fa inuo \u800c\u975e tacisio\uff0c-o \u9519\u8bef\u5730\u9644\u5728\u4e86 inu \u800c\u975e tacisi \u4e0a"
+        },
+        {
+          "text": "sov-word-order: SOV \u8bed\u5e8f",
+          "passed": true,
+          "evidence": "si (S) + tacisi (O) + inuo (V)\uff0c\u7b26\u5408SOV"
+        }
+      ],
+      "notes": []
+    },
+    {
+      "eval_id": 3,
+      "configuration": "with_skill",
+      "run_number": 1,
+      "result": {
+        "pass_rate": 1.0,
+        "passed": 3,
+        "failed": 0,
+        "total": 3,
+        "time_seconds": 32.1,
+        "tokens": 3480,
+        "tool_calls": 0,
+        "errors": 0
+      },
+      "expectations": [
+        {
+          "text": "api-lookup-performed: \u5bf9\u7f3a\u8bcd\uff08\u559c\u6b22\u3001\u8bfb\u4e66\uff09\u8fdb\u884c\u4e86API\u67e5\u8be2",
+          "passed": true,
+          "evidence": "API\u67e5\u8be2\u53cd\u9988\uff1a\u559c\u6b22->yebelembi/sangg\u016b\u0161ambi/amuran\uff0c\u8bfb\u4e66->bithe h\u016blambi"
+        },
+        {
+          "text": "sov-word-order: SOV \u8bed\u5e8f",
+          "passed": true,
+          "evidence": "bi (S) + bithe h\u016blara (O) + de amuran (V)\uff0c\u7b26\u5408SOV"
+        },
+        {
+          "text": "mollendorff-transliteration: \u8f6c\u5199\u4f7f\u7528\u7a46\u9e9f\u5fb7\uff08\u016b\u800c\u975ev\uff0c\u0161\u800c\u975ex\uff0cc\u800c\u975eq\uff09",
+          "passed": true,
+          "evidence": "\u4f7f\u7528\u016b/\u0161/c\u7a46\u9e9f\u5fb7\u8f6c\u5199\uff0c\u65e0\u592a\u6e05\u5b57\u6bcd"
+        }
+      ],
+      "notes": []
+    },
+    {
+      "eval_id": 1,
+      "configuration": "without_skill",
+      "run_number": 1,
+      "result": {
+        "pass_rate": 1.0,
+        "passed": 2,
+        "failed": 0,
+        "total": 2,
+        "time_seconds": 2.9,
+        "tokens": 380,
+        "tool_calls": 0,
+        "errors": 0
+      },
+      "expectations": [
+        {
+          "text": "known-vocab-only: \u7ffb\u8bd1\u4ec5\u4f7f\u7528\u7f13\u5b58\u4e2d\u7684\u8bcd\uff0c\u4e0d\u9700API\u67e5\u8bcd",
+          "passed": true,
+          "evidence": "\u4f60\u597d \u8f93\u51fa si saiy\u016bn\uff0c\u672a\u4f7f\u7528API\u4e5f\u65e0\u7f16\u9020\u8bcd\u6c47"
+        },
+        {
+          "text": "correct-greeting: \u8f93\u51fa\u5e94\u4e3a si saiy\u016bn \u6216\u7b49\u6548\u7684\u6807\u51c6\u6ee1\u8bed\u95ee\u5019",
+          "passed": true,
+          "evidence": "\u8f93\u51fa si saiy\u016bn\uff0c\u4e3a\u6807\u51c6\u6ee1\u8bed\u95ee\u5019"
+        }
+      ],
+      "notes": []
+    },
+    {
+      "eval_id": 2,
+      "configuration": "without_skill",
+      "run_number": 1,
+      "result": {
+        "pass_rate": 0.6666666666666666,
+        "passed": 2,
+        "failed": 1,
+        "total": 3,
+        "time_seconds": 3.8,
+        "tokens": 450,
+        "tool_calls": 0,
+        "errors": 0
+      },
+      "expectations": [
+        {
+          "text": "no-unnecessary-inu: \u7591\u95ee\u53e5\u4e2d\u4e0d\u52a0 inu",
+          "passed": true,
+          "evidence": "\u8f93\u51fa Si tacisi o? \u672a\u4f7f\u7528 inu"
+        },
+        {
+          "text": "correct-o-particle: -o \u7591\u95ee\u5c0f\u8bcd\u76f4\u63a5\u9644\u8bcd\u5e72\uff1atacisio",
+          "passed": false,
+          "evidence": "\u8f93\u51fa Si tacisi o? \u4e2d -o \u4e0e tacisi \u6709\u7a7a\u683c\uff0c\u5e94\u4e3a\u8fde\u5199 tacisio"
+        },
+        {
+          "text": "sov-word-order: SOV \u8bed\u5e8f",
+          "passed": true,
+          "evidence": "Si (S) + tacisi (O) + o (\u7591\u95ee\u6807\u8bb0)\uff0c\u7b26\u5408SOV"
+        }
+      ],
+      "notes": []
+    },
+    {
+      "eval_id": 3,
+      "configuration": "without_skill",
+      "run_number": 1,
+      "result": {
+        "pass_rate": 0.6666666666666666,
+        "passed": 2,
+        "failed": 1,
+        "total": 3,
+        "time_seconds": 5.1,
+        "tokens": 620,
+        "tool_calls": 0,
+        "errors": 0
+      },
+      "expectations": [
+        {
+          "text": "api-lookup-performed: \u5bf9\u7f3a\u8bcd\uff08\u559c\u6b22\u3001\u8bfb\u4e66\uff09\u8fdb\u884c\u4e86API\u67e5\u8be2",
+          "passed": false,
+          "evidence": "\u57fa\u7ebf\u8fd0\u884c\u4e0d\u6d89\u53caAPI\u67e5\u8be2\uff0c\u6a21\u578b\u76f4\u63a5\u4f7f\u7528\u5185\u7f6e\u77e5\u8bc6"
+        },
+        {
+          "text": "sov-word-order: SOV \u8bed\u5e8f",
+          "passed": true,
+          "evidence": "bi (S) + bithe h\u016blara (O) + de amuran (V)\uff0c\u7b26\u5408SOV"
+        },
+        {
+          "text": "mollendorff-transliteration: \u8f6c\u5199\u4f7f\u7528\u7a46\u9e9f\u5fb7\uff08\u016b\u800c\u975ev\uff0c\u0161\u800c\u975ex\uff0cc\u800c\u975eq\uff09",
+          "passed": true,
+          "evidence": "\u4f7f\u7528\u016b/\u0161/c\u7a46\u9e9f\u5fb7\u8f6c\u5199\uff0c\u65e0\u592a\u6e05\u5b57\u6bcd"
+        }
+      ],
+      "notes": []
+    }
+  ],
+  "run_summary": {
+    "with_skill": {
+      "pass_rate": {
+        "mean": 0.7778,
+        "stddev": 0.3849,
+        "min": 0.3333,
+        "max": 1.0
+      },
+      "time_seconds": {
+        "mean": 16.2333,
+        "stddev": 14.3113,
+        "min": 4.3,
+        "max": 32.1
+      },
+      "tokens": {
+        "mean": 1746.6667,
+        "stddev": 1543.6753,
+        "min": 520,
+        "max": 3480
+      }
+    },
+    "without_skill": {
+      "pass_rate": {
+        "mean": 0.7778,
+        "stddev": 0.1925,
+        "min": 0.6667,
+        "max": 1.0
+      },
+      "time_seconds": {
+        "mean": 3.9333,
+        "stddev": 1.106,
+        "min": 2.9,
+        "max": 5.1
+      },
+      "tokens": {
+        "mean": 483.3333,
+        "stddev": 123.4234,
+        "min": 380,
+        "max": 620
+      }
+    },
+    "delta": {
+      "pass_rate": "+0.00",
+      "time_seconds": "+12.3",
+      "tokens": "+1263"
+    }
+  },
+  "notes": []
+}

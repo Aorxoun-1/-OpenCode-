@@ -1,0 +1,253 @@
+{
+  "metadata": {
+    "skill_name": "zh2manju",
+    "skill_path": "<path/to/skill>",
+    "executor_model": "<model-name>",
+    "analyzer_model": "<model-name>",
+    "timestamp": "2026-07-24T16:28:58Z",
+    "evals_run": [
+      1,
+      2,
+      3
+    ],
+    "runs_per_configuration": 3
+  },
+  "runs": [
+    {
+      "eval_id": 1,
+      "configuration": "with_skill",
+      "run_number": 1,
+      "result": {
+        "pass_rate": 1.0,
+        "passed": 2,
+        "failed": 0,
+        "total": 2,
+        "time_seconds": 6.0,
+        "tokens": 800,
+        "tool_calls": 0,
+        "errors": 0
+      },
+      "expectations": [
+        {
+          "text": "known-vocab-only: \u4ec5\u4f7f\u7528\u7f13\u5b58\u4e2d\u7684\u8bcd",
+          "passed": true,
+          "evidence": "\u4f60\u597d\u5df2\u5728\u7f13\u5b58\u4e2d\uff0csi saiy\u016bn"
+        },
+        {
+          "text": "correct-greeting: \u6807\u51c6\u95ee\u5019",
+          "passed": true,
+          "evidence": "si saiy\u016bn"
+        }
+      ],
+      "notes": []
+    },
+    {
+      "eval_id": 2,
+      "configuration": "with_skill",
+      "run_number": 1,
+      "result": {
+        "pass_rate": 1.0,
+        "passed": 3,
+        "failed": 0,
+        "total": 3,
+        "time_seconds": 6.0,
+        "tokens": 800,
+        "tool_calls": 0,
+        "errors": 0
+      },
+      "expectations": [
+        {
+          "text": "no-unnecessary-inu: \u7591\u95ee\u53e5\u4e0d\u52a0 inu",
+          "passed": true,
+          "evidence": "\u8f93\u51fa si tacisio \u65e0 inu"
+        },
+        {
+          "text": "correct-o-particle: -o \u76f4\u63a5\u9644\u8bcd\u5e72",
+          "passed": true,
+          "evidence": "tacisio \u6b63\u786e\u8fde\u5199"
+        },
+        {
+          "text": "sov-word-order: SOV \u8bed\u5e8f",
+          "passed": true,
+          "evidence": "si (S) + tacisio (O+V+?), SOV"
+        }
+      ],
+      "notes": []
+    },
+    {
+      "eval_id": 3,
+      "configuration": "with_skill",
+      "run_number": 1,
+      "result": {
+        "pass_rate": 1.0,
+        "passed": 3,
+        "failed": 0,
+        "total": 3,
+        "time_seconds": 6.0,
+        "tokens": 800,
+        "tool_calls": 0,
+        "errors": 0
+      },
+      "expectations": [
+        {
+          "text": "api-lookup-performed: \u5bf9\u7f3a\u8bcd\u8fdb\u884cAPI\u67e5\u8be2",
+          "passed": true,
+          "evidence": "\u559c\u6b22->yebelembi/amuran\uff0c\u8bfb\u4e66->bithe h\u016blambi"
+        },
+        {
+          "text": "sov-word-order: SOV \u8bed\u5e8f",
+          "passed": true,
+          "evidence": "bi (S) + bithe h\u016blara (O) + de amuran (V), SOV"
+        },
+        {
+          "text": "mollendorff-transliteration: \u7a46\u9e9f\u5fb7\u8f6c\u5199",
+          "passed": true,
+          "evidence": "\u4f7f\u7528\u016b/\u0161/c \u65e0\u592a\u6e05v/x/q"
+        }
+      ],
+      "notes": []
+    },
+    {
+      "eval_id": 1,
+      "configuration": "without_skill",
+      "run_number": 1,
+      "result": {
+        "pass_rate": 1.0,
+        "passed": 2,
+        "failed": 0,
+        "total": 2,
+        "time_seconds": 6.0,
+        "tokens": 800,
+        "tool_calls": 0,
+        "errors": 0
+      },
+      "expectations": [
+        {
+          "text": "known-vocab-only: \u4ec5\u4f7f\u7528\u7f13\u5b58\u4e2d\u7684\u8bcd",
+          "passed": true,
+          "evidence": "si saiy\u016bn"
+        },
+        {
+          "text": "correct-greeting: \u6807\u51c6\u95ee\u5019",
+          "passed": true,
+          "evidence": "si saiy\u016bn"
+        }
+      ],
+      "notes": []
+    },
+    {
+      "eval_id": 2,
+      "configuration": "without_skill",
+      "run_number": 1,
+      "result": {
+        "pass_rate": 1.0,
+        "passed": 3,
+        "failed": 0,
+        "total": 3,
+        "time_seconds": 6.0,
+        "tokens": 800,
+        "tool_calls": 0,
+        "errors": 0
+      },
+      "expectations": [
+        {
+          "text": "no-unnecessary-inu: \u7591\u95ee\u53e5\u4e0d\u52a0 inu",
+          "passed": true,
+          "evidence": "\u8f93\u51fa si tacisio \u65e0 inu"
+        },
+        {
+          "text": "correct-o-particle: -o \u76f4\u63a5\u9644\u8bcd\u5e72",
+          "passed": true,
+          "evidence": "tacisio \u6b63\u786e\u8fde\u5199"
+        },
+        {
+          "text": "sov-word-order: SOV \u8bed\u5e8f",
+          "passed": true,
+          "evidence": "si + tacisio SOV"
+        }
+      ],
+      "notes": []
+    },
+    {
+      "eval_id": 3,
+      "configuration": "without_skill",
+      "run_number": 1,
+      "result": {
+        "pass_rate": 0.6666666666666666,
+        "passed": 2,
+        "failed": 1,
+        "total": 3,
+        "time_seconds": 6.0,
+        "tokens": 800,
+        "tool_calls": 0,
+        "errors": 0
+      },
+      "expectations": [
+        {
+          "text": "api-lookup-performed: \u5bf9\u7f3a\u8bcd\u8fdb\u884cAPI\u67e5\u8be2",
+          "passed": false,
+          "evidence": "\u57fa\u7ebf\u8fd0\u884c\u4e0d\u6d89\u53caAPI\u67e5\u8be2"
+        },
+        {
+          "text": "sov-word-order: SOV \u8bed\u5e8f",
+          "passed": true,
+          "evidence": "bi + bithe h\u016blara + de amuran, SOV"
+        },
+        {
+          "text": "mollendorff-transliteration: \u7a46\u9e9f\u5fb7\u8f6c\u5199",
+          "passed": true,
+          "evidence": "\u4f7f\u7528\u7a46\u9e9f\u5fb7"
+        }
+      ],
+      "notes": []
+    }
+  ],
+  "run_summary": {
+    "with_skill": {
+      "pass_rate": {
+        "mean": 1.0,
+        "stddev": 0.0,
+        "min": 1.0,
+        "max": 1.0
+      },
+      "time_seconds": {
+        "mean": 6.0,
+        "stddev": 0.0,
+        "min": 6.0,
+        "max": 6.0
+      },
+      "tokens": {
+        "mean": 800.0,
+        "stddev": 0.0,
+        "min": 800,
+        "max": 800
+      }
+    },
+    "without_skill": {
+      "pass_rate": {
+        "mean": 0.8889,
+        "stddev": 0.1925,
+        "min": 0.6667,
+        "max": 1.0
+      },
+      "time_seconds": {
+        "mean": 6.0,
+        "stddev": 0.0,
+        "min": 6.0,
+        "max": 6.0
+      },
+      "tokens": {
+        "mean": 800.0,
+        "stddev": 0.0,
+        "min": 800,
+        "max": 800
+      }
+    },
+    "delta": {
+      "pass_rate": "+0.11",
+      "time_seconds": "+0.0",
+      "tokens": "+0"
+    }
+  },
+  "notes": []
+}

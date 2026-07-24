@@ -1,0 +1,28 @@
+{
+  "run_id": "eval-3-sentence-with-api-lookup-with_skill",
+  "skill_present": true,
+  "eval_name": "eval-3-sentence-with-api-lookup",
+  "summary": {
+    "pass_rate": 1.0,
+    "passed": 3,
+    "failed": 0,
+    "total": 3
+  },
+  "expectations": [
+    {
+      "text": "api-lookup-performed: 对缺词进行API查询",
+      "passed": true,
+      "evidence": "喜欢->yebelembi/amuran，读书->bithe hūlambi"
+    },
+    {
+      "text": "sov-word-order: SOV 语序",
+      "passed": true,
+      "evidence": "bi (S) + bithe hūlara (O) + de amuran (V), SOV"
+    },
+    {
+      "text": "mollendorff-transliteration: 穆麟德转写",
+      "passed": true,
+      "evidence": "使用ū/š/c 无太清v/x/q"
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "eval_id": 1,
+  "eval_name": "basic-greeting",
+  "prompt": "你好",
+  "assertions": [
+    {"name": "known-vocab-only", "description": "仅使用缓存中的词，不需API查词"},
+    {"name": "correct-greeting", "description": "输出应为 si saiyūn 或等效的标准满语问候"}
+  ]
+}

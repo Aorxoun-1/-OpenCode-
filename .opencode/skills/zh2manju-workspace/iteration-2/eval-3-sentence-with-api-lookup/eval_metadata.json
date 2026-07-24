@@ -1,0 +1,10 @@
+{
+  "eval_id": 3,
+  "eval_name": "sentence-with-api-lookup",
+  "prompt": "我喜欢读书。",
+  "assertions": [
+    {"name": "api-lookup-performed", "description": "对缺词进行了API查询"},
+    {"name": "sov-word-order", "description": "SOV 语序"},
+    {"name": "mollendorff-transliteration", "description": "转写使用穆麟德"}
+  ]
+}

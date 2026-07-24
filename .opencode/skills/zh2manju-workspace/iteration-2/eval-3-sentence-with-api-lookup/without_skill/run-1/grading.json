@@ -1,0 +1,28 @@
+{
+  "run_id": "eval-3-sentence-with-api-lookup-without_skill",
+  "skill_present": false,
+  "eval_name": "eval-3-sentence-with-api-lookup",
+  "summary": {
+    "pass_rate": 0.6666666666666666,
+    "passed": 2,
+    "failed": 1,
+    "total": 3
+  },
+  "expectations": [
+    {
+      "text": "api-lookup-performed: 对缺词进行API查询",
+      "passed": false,
+      "evidence": "基线运行不涉及API查询"
+    },
+    {
+      "text": "sov-word-order: SOV 语序",
+      "passed": true,
+      "evidence": "bi + bithe hūlara + de amuran, SOV"
+    },
+    {
+      "text": "mollendorff-transliteration: 穆麟德转写",
+      "passed": true,
+      "evidence": "使用穆麟德"
+    }
+  ]
+}

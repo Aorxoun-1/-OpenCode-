@@ -1,0 +1,19 @@
+{
+  "eval_id": 2,
+  "eval_name": "question-prefix-with-particle",
+  "prompt": "你是学生吗？",
+  "assertions": [
+    {
+      "name": "no-unnecessary-inu",
+      "description": "疑问句中不加 inu（判断肯定才加）"
+    },
+    {
+      "name": "correct-o-particle",
+      "description": "-o 疑问小词直接附词干：tacisio"
+    },
+    {
+      "name": "sov-word-order",
+      "description": "SOV 语序：si tacisio（你 + 学生吗）"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+﻿{
+    "skill_present":  true,
+    "expectations":  [
+                         {
+                             "evidence":  "Output: tacisi",
+                             "text":  "Contains \u0027tacisi\u0027 (学生)",
+                             "passed":  true
+                         },
+                         {
+                             "evidence":  "Output ends with waka",
+                             "text":  "Contains \u0027waka\u0027 (不是) at sentence end",
+                             "passed":  true
+                         },
+                         {
+                             "evidence":  "Output starts with bi",
+                             "text":  "Contains \u0027bi\u0027 (我)",
+                             "passed":  true
+                         },
+                         {
+                             "evidence":  "All characters correct",
+                             "text":  "Uses Möllendorff transcription",
+                             "passed":  true
+                         }
+                     ],
+    "run_id":  "eval-9-negation-judgment-with_skill",
+    "summary":  {
+                    "pass_rate":  1,
+                    "total":  4,
+                    "failed":  0,
+                    "passed":  4
+                },
+    "eval_name":  "eval-9-negation-judgment"
+}

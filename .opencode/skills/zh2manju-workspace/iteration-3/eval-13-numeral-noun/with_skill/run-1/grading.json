@@ -1,0 +1,28 @@
+﻿{
+    "skill_present":  true,
+    "expectations":  [
+                         {
+                             "evidence":  "Output: ilan",
+                             "text":  "Contains \u0027ilan\u0027 (三)",
+                             "passed":  true
+                         },
+                         {
+                             "evidence":  "bithe is singular, not plural",
+                             "text":  "Contains \u0027bithe\u0027 (书) in singular form",
+                             "passed":  true
+                         },
+                         {
+                             "evidence":  "All characters correct",
+                             "text":  "Uses Möllendorff transcription",
+                             "passed":  true
+                         }
+                     ],
+    "run_id":  "eval-13-numeral-noun-with_skill",
+    "summary":  {
+                    "pass_rate":  1,
+                    "total":  3,
+                    "failed":  0,
+                    "passed":  3
+                },
+    "eval_name":  "eval-13-numeral-noun"
+}

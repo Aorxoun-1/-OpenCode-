@@ -1,0 +1,23 @@
+{
+  "run_id": "eval-1-basic-greeting-with_skill",
+  "skill_present": true,
+  "eval_name": "basic-greeting",
+  "expectations": [
+    {
+      "text": "known-vocab-only: 翻译仅使用缓存中的词，不需API查词",
+      "passed": true,
+      "evidence": "你好 已在缓存中 -> si saiyūn，无需API查词"
+    },
+    {
+      "text": "correct-greeting: 输出应为 si saiyūn 或等效的标准满语问候",
+      "passed": true,
+      "evidence": "输出 si saiyūn，为标准满语问候"
+    }
+  ],
+  "summary": {
+    "pass_rate": 1.0,
+    "passed": 2,
+    "failed": 0,
+    "total": 2
+  }
+}

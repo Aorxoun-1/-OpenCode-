@@ -1,0 +1,207 @@
+{
+  "skill_name": "zh2manju",
+  "evals": [
+    {
+      "id": 1,
+      "name": "basic-greeting",
+      "prompt": "你好",
+      "expected_output": "Basic greeting in Manchu (si saiyūn). Should use existing cache without API lookup.",
+      "files": [],
+      "expectations": [
+        "Output contains 'si saiyūn'",
+        "Uses Möllendorff transcription (si, not si; saiyūn not saiyvn)",
+        "No API lookup needed - all words in cache"
+      ]
+    },
+    {
+      "id": 2,
+      "name": "question-prefix-with-particle",
+      "prompt": "你是学生吗？",
+      "expected_output": "是否疑问句。用疑问小词 -o 直接附在词干后，不加 inu。应为 si tacisio 等格式。",
+      "files": [],
+      "expectations": [
+        "Translation contains 'tacisio' or equivalent with -o attached to stem",
+        "Does NOT contain 'inuo' or 'inu o'",
+        "Uses Möllendorff transcription"
+      ]
+    },
+    {
+      "id": 3,
+      "name": "sentence-with-api-lookup",
+      "prompt": "我喜欢读书。",
+      "expected_output": "需要查 API 补词汇（喜欢、读书）。SOV 语序，读书用 bithe hūlambi 或类似表达。",
+      "files": [],
+      "expectations": [
+        "Translation follows SOV word order (object before verb)",
+        "Contains 'bithe' (书)",
+        "Contains 'hūla-' or 'hūlambi' (读)",
+        "Uses Möllendorff transcription"
+      ]
+    },
+    {
+      "id": 4,
+      "name": "tech-vocabulary-phone",
+      "prompt": "我用手机看新闻。",
+      "expected_output": "含 aššafun（手机），SOV 语序。",
+      "files": [],
+      "expectations": [
+        "Contains 'aššafun' (手机)",
+        "Follows SOV word order",
+        "Uses Möllendorff transcription"
+      ]
+    },
+    {
+      "id": 5,
+      "name": "tech-vocabulary-software",
+      "prompt": "我在用软件写代码。",
+      "expected_output": "含 uhuktun（软件）和 temge（代码），SOV 语序。",
+      "files": [],
+      "expectations": [
+        "Contains 'uhuktun' (软件)",
+        "Contains 'temge' (代码)",
+        "Follows SOV word order",
+        "Uses Möllendorff transcription"
+      ]
+    },
+    {
+      "id": 6,
+      "name": "daily-life-eating",
+      "prompt": "我和朋友一起吃饭。",
+      "expected_output": "含 gucu（朋友）和 budalambi（吃饭），SOV 语序。",
+      "files": [],
+      "expectations": [
+        "Contains 'gucu' (朋友)",
+        "Contains 'budala-' or 'budalambi' (吃饭)",
+        "Follows SOV word order",
+        "Uses Möllendorff transcription"
+      ]
+    },
+    {
+      "id": 7,
+      "name": "tech-vocabulary-ai",
+      "prompt": "人工智能是智能的。",
+      "expected_output": "含 mergetun（人工智能）和 mergengge（智能），inu 用于判断句。",
+      "files": [],
+      "expectations": [
+        "Contains 'mergetun' (人工智能)",
+        "Contains 'mergengge' (智能)",
+        "Uses Möllendorff transcription"
+      ]
+    },
+    {
+      "id": 8,
+      "name": "question-tech",
+      "prompt": "你在学习编程吗？",
+      "expected_output": "疑问句，-o 附在学习词干后，不加 inu。",
+      "files": [],
+      "expectations": [
+        "Contains 'tacimbi' or 'taci-' (学习) with -o attached",
+        "Contains '-o' as question particle attached to stem",
+        "Does NOT contain 'inuo'",
+        "Uses Möllendorff transcription"
+      ]
+    },
+    {
+      "id": 9,
+      "name": "negation-judgment",
+      "prompt": "我不是学生。",
+      "expected_output": "否定判断句。用 waka（不是）结尾。应为 bi tacisi waka。",
+      "files": [],
+      "expectations": [
+        "Contains 'tacisi' (学生)",
+        "Contains 'waka' (不是) at or near end of sentence",
+        "Contains 'bi' (我)",
+        "Uses Möllendorff transcription"
+      ]
+    },
+    {
+      "id": 10,
+      "name": "genitive-construction",
+      "prompt": "我的朋友。",
+      "expected_output": "属格结构。mini（我的）+ gucu（朋友）。",
+      "files": [],
+      "expectations": [
+        "Contains 'mini' (我的, genitive of bi)",
+        "Contains 'gucu' (朋友)",
+        "Uses Möllendorff transcription"
+      ]
+    },
+    {
+      "id": 11,
+      "name": "past-tense",
+      "prompt": "我读了书。",
+      "expected_output": "一般过去时。hūla-（读）的过去时形式 hūlaha，SOV 语序。",
+      "files": [],
+      "expectations": [
+        "Contains 'hūlaha' or 'hūla' with past tense suffix -ha/-he/-ho",
+        "Contains 'bithe' (书)",
+        "Contains 'bi' (我)",
+        "Uses Möllendorff transcription"
+      ]
+    },
+    {
+      "id": 12,
+      "name": "instrumental-case",
+      "prompt": "我用电脑工作。",
+      "expected_output": "工具格。bodotun（电脑）+ i（工具格助词），tušambi（工作）在句末。",
+      "files": [],
+      "expectations": [
+        "Contains 'bodotun' (电脑)",
+        "Contains 'tušambi' or 'tuša-' (工作) as verb at end",
+        "Contains 'bi' (我)",
+        "Uses Möllendorff transcription"
+      ]
+    },
+    {
+      "id": 13,
+      "name": "numeral-noun",
+      "prompt": "三本书。",
+      "expected_output": "数词+名词。ilan（三）+ bithe（书），数词后名词用单数。",
+      "files": [],
+      "expectations": [
+        "Contains 'ilan' (三)",
+        "Contains 'bithe' (书) in singular form",
+        "Uses Möllendorff transcription"
+      ]
+    },
+    {
+      "id": 14,
+      "name": "locative-case",
+      "prompt": "我在家学习。",
+      "expected_output": "位格。boo（家）+ de（位格助词），tacimbi（学习）在句末。",
+      "files": [],
+      "expectations": [
+        "Contains 'boode' or 'boo de' (在家，位格)",
+        "Contains 'tacimbi' or 'taci-' (学习) as verb at end",
+        "Contains 'bi' (我)",
+        "Uses Möllendorff transcription"
+      ]
+    },
+    {
+      "id": 15,
+      "name": "negative-question",
+      "prompt": "你不是学生吗？",
+      "expected_output": "否定疑问句。waka（不是）+ o（疑问小词）→ wakao。不应有 inu。",
+      "files": [],
+      "expectations": [
+        "Contains 'tacisi' (学生)",
+        "Contains 'wakao' or 'waka o' (不是吗)",
+        "Does NOT contain 'inu'",
+        "Uses Möllendorff transcription"
+      ]
+    },
+    {
+      "id": 16,
+      "name": "compound-tech-sentence",
+      "prompt": "我在手机上学习满语。",
+      "expected_output": "位格 + 科技词汇。aššafun（手机）+ de（位格），tacimbi（学习），manju gisun（满语）。",
+      "files": [],
+      "expectations": [
+        "Contains 'aššafun' (手机) with locative de",
+        "Contains 'tacimbi' or 'taci-' (学习)",
+        "Contains 'manju gisun' or equivalent (满语)",
+        "Uses Möllendorff transcription"
+      ]
+    }
+  ]
+}

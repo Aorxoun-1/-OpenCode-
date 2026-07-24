@@ -1,0 +1,33 @@
+﻿{
+    "skill_present":  true,
+    "expectations":  [
+                         {
+                             "evidence":  "Output: bodotun",
+                             "text":  "Contains \u0027bodotun\u0027 (电脑)",
+                             "passed":  true
+                         },
+                         {
+                             "evidence":  "Output ends with tušambi",
+                             "text":  "Contains \u0027tušambi\u0027 as verb at end",
+                             "passed":  true
+                         },
+                         {
+                             "evidence":  "Output starts with bi",
+                             "text":  "Contains \u0027bi\u0027 (我)",
+                             "passed":  true
+                         },
+                         {
+                             "evidence":  "Uses tušambi (š)",
+                             "text":  "Uses Möllendorff transcription",
+                             "passed":  true
+                         }
+                     ],
+    "run_id":  "eval-12-instrumental-case-with_skill",
+    "summary":  {
+                    "pass_rate":  1,
+                    "total":  4,
+                    "failed":  0,
+                    "passed":  4
+                },
+    "eval_name":  "eval-12-instrumental-case"
+}

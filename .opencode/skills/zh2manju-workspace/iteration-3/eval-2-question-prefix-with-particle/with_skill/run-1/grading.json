@@ -1,0 +1,28 @@
+﻿{
+    "skill_present":  true,
+    "expectations":  [
+                         {
+                             "evidence":  "Output: si tacisio",
+                             "text":  "Contains \u0027tacisio\u0027 with -o attached to stem",
+                             "passed":  true
+                         },
+                         {
+                             "evidence":  "No inu in output",
+                             "text":  "Does NOT contain \u0027inuo\u0027 or \u0027inu o\u0027",
+                             "passed":  true
+                         },
+                         {
+                             "evidence":  "tacisio uses c not q",
+                             "text":  "Uses Möllendorff transcription",
+                             "passed":  true
+                         }
+                     ],
+    "run_id":  "eval-2-question-prefix-with-particle-with_skill",
+    "summary":  {
+                    "pass_rate":  1,
+                    "total":  3,
+                    "failed":  0,
+                    "passed":  3
+                },
+    "eval_name":  "eval-2-question-prefix-with-particle"
+}

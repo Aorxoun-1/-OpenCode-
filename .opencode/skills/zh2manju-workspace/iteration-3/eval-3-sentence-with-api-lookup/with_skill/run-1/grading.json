@@ -1,0 +1,33 @@
+﻿{
+    "skill_present":  true,
+    "expectations":  [
+                         {
+                             "evidence":  "bi bithe hūlara de amuran - object bithe before verb hūlara",
+                             "text":  "Follows SOV word order",
+                             "passed":  true
+                         },
+                         {
+                             "evidence":  "Output contains bithe",
+                             "text":  "Contains \u0027bithe\u0027 (书)",
+                             "passed":  true
+                         },
+                         {
+                             "evidence":  "Output contains hūlara (stem hūla-)",
+                             "text":  "Contains \u0027hūla-\u0027 or \u0027hūlambi\u0027 (读)",
+                             "passed":  true
+                         },
+                         {
+                             "evidence":  "Uses hūlara (ū)",
+                             "text":  "Uses Möllendorff transcription",
+                             "passed":  true
+                         }
+                     ],
+    "run_id":  "eval-3-sentence-with-api-lookup-with_skill",
+    "summary":  {
+                    "pass_rate":  1,
+                    "total":  4,
+                    "failed":  0,
+                    "passed":  4
+                },
+    "eval_name":  "eval-3-sentence-with-api-lookup"
+}

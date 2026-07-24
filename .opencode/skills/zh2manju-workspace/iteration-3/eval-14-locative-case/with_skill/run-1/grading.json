@@ -1,0 +1,33 @@
+﻿{
+    "skill_present":  true,
+    "expectations":  [
+                         {
+                             "evidence":  "Output: boode",
+                             "text":  "Contains \u0027boode\u0027 or \u0027boo de\u0027 (位格)",
+                             "passed":  true
+                         },
+                         {
+                             "evidence":  "Output ends with tacimbi",
+                             "text":  "Contains \u0027tacimbi\u0027 as verb at end",
+                             "passed":  true
+                         },
+                         {
+                             "evidence":  "Output starts with bi",
+                             "text":  "Contains \u0027bi\u0027 (我)",
+                             "passed":  true
+                         },
+                         {
+                             "evidence":  "All characters correct",
+                             "text":  "Uses Möllendorff transcription",
+                             "passed":  true
+                         }
+                     ],
+    "run_id":  "eval-14-locative-case-with_skill",
+    "summary":  {
+                    "pass_rate":  1,
+                    "total":  4,
+                    "failed":  0,
+                    "passed":  4
+                },
+    "eval_name":  "eval-14-locative-case"
+}

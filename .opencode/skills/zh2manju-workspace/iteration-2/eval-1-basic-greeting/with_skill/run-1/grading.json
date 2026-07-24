@@ -1,0 +1,23 @@
+{
+  "run_id": "eval-1-basic-greeting-with_skill",
+  "skill_present": true,
+  "eval_name": "eval-1-basic-greeting",
+  "summary": {
+    "pass_rate": 1.0,
+    "passed": 2,
+    "failed": 0,
+    "total": 2
+  },
+  "expectations": [
+    {
+      "text": "known-vocab-only: 仅使用缓存中的词",
+      "passed": true,
+      "evidence": "你好已在缓存中，si saiyūn"
+    },
+    {
+      "text": "correct-greeting: 标准问候",
+      "passed": true,
+      "evidence": "si saiyūn"
+    }
+  ]
+}

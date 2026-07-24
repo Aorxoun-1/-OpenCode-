@@ -1,0 +1,28 @@
+﻿{
+    "skill_present":  true,
+    "expectations":  [
+                         {
+                             "evidence":  "Output: si saiyūn",
+                             "text":  "Output contains \u0027si saiyūn\u0027",
+                             "passed":  true
+                         },
+                         {
+                             "evidence":  "saiyūn uses ū",
+                             "text":  "Uses Möllendorff transcription",
+                             "passed":  true
+                         },
+                         {
+                             "evidence":  "All words in cache",
+                             "text":  "No API lookup needed",
+                             "passed":  true
+                         }
+                     ],
+    "run_id":  "eval-1-basic-greeting-with_skill",
+    "summary":  {
+                    "pass_rate":  1,
+                    "total":  3,
+                    "failed":  0,
+                    "passed":  3
+                },
+    "eval_name":  "eval-1-basic-greeting"
+}

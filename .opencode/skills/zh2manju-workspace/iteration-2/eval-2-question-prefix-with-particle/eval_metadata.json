@@ -1,0 +1,10 @@
+{
+  "eval_id": 2,
+  "eval_name": "question-prefix-with-particle",
+  "prompt": "你是学生吗？",
+  "assertions": [
+    {"name": "no-unnecessary-inu", "description": "疑问句中不加 inu"},
+    {"name": "correct-o-particle", "description": "-o 直接附词干：tacisio 而非 tacisi-o 或 inuo"},
+    {"name": "sov-word-order", "description": "SOV 语序"}
+  ]
+}

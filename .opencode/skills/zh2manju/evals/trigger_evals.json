@@ -1,0 +1,82 @@
+[
+  {
+    "query": "帮我把这句话翻译成满文：今天天气真好",
+    "should_trigger": true
+  },
+  {
+    "query": "这个满语怎么说？——我喜欢你",
+    "should_trigger": true
+  },
+  {
+    "query": "我用手机看新闻，这个用满语怎么说？",
+    "should_trigger": true
+  },
+  {
+    "query": "谢谢用满文怎么说啊",
+    "should_trigger": true
+  },
+  {
+    "query": "满语'人工智能'这个词怎么写？",
+    "should_trigger": true
+  },
+  {
+    "query": "我在用软件写代码，满语怎么翻译？",
+    "should_trigger": true
+  },
+  {
+    "query": "周末和朋友一起吃饭，满语怎么说？",
+    "should_trigger": true
+  },
+  {
+    "query": "这句话用满语怎么讲：你是我的好朋友",
+    "should_trigger": true
+  },
+  {
+    "query": "数据用满语怎么说？",
+    "should_trigger": true
+  },
+  {
+    "query": "我正在学习编程，这个用满文怎么表达？",
+    "should_trigger": true
+  },
+  {
+    "query": "满语属于哪个语系",
+    "should_trigger": true
+  },
+  {
+    "query": "满族有哪些传统节日",
+    "should_trigger": true
+  },
+  {
+    "query": "锡伯语和满语有什么区别",
+    "should_trigger": true
+  },
+  {
+    "query": "推荐几本满语学习教材",
+    "should_trigger": true
+  },
+  {
+    "query": "清朝的官方语言是满语吗",
+    "should_trigger": true
+  },
+  {
+    "query": "满文有多少个字母，怎么发音",
+    "should_trigger": true
+  },
+  {
+    "query": "蒙古语和满语哪个更难学",
+    "should_trigger": true
+  },
+  {
+    "query": "女真文和满文是一回事吗",
+    "should_trigger": true
+  },
+  {
+    "query": "满语快要失传了吗",
+    "should_trigger": true
+  },
+  {
+    "query": "有没有好用的满文输入法",
+    "should_trigger": true
+  }
+]

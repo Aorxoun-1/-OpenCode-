@@ -1,0 +1,33 @@
+﻿{
+    "skill_present":  true,
+    "expectations":  [
+                         {
+                             "evidence":  "Output: gucu",
+                             "text":  "Contains \u0027gucu\u0027 (朋友)",
+                             "passed":  true
+                         },
+                         {
+                             "evidence":  "Output: budalambi",
+                             "text":  "Contains \u0027budala-\u0027 or \u0027budalambi\u0027 (吃饭)",
+                             "passed":  true
+                         },
+                         {
+                             "evidence":  "bi gucu i emgi budalambi",
+                             "text":  "Follows SOV word order",
+                             "passed":  true
+                         },
+                         {
+                             "evidence":  "No Taiqing characters",
+                             "text":  "Uses Möllendorff transcription",
+                             "passed":  true
+                         }
+                     ],
+    "run_id":  "eval-6-daily-life-eating-with_skill",
+    "summary":  {
+                    "pass_rate":  1,
+                    "total":  4,
+                    "failed":  0,
+                    "passed":  4
+                },
+    "eval_name":  "eval-6-daily-life-eating"
+}

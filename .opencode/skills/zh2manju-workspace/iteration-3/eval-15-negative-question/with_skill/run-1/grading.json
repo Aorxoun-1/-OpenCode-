@@ -1,0 +1,33 @@
+﻿{
+    "skill_present":  true,
+    "expectations":  [
+                         {
+                             "evidence":  "Output: tacisi",
+                             "text":  "Contains \u0027tacisi\u0027 (学生)",
+                             "passed":  true
+                         },
+                         {
+                             "evidence":  "Output: wakao = waka + o",
+                             "text":  "Contains \u0027wakao\u0027 (不是吗)",
+                             "passed":  true
+                         },
+                         {
+                             "evidence":  "No inu in output",
+                             "text":  "Does NOT contain \u0027inu\u0027",
+                             "passed":  true
+                         },
+                         {
+                             "evidence":  "All characters correct",
+                             "text":  "Uses Möllendorff transcription",
+                             "passed":  true
+                         }
+                     ],
+    "run_id":  "eval-15-negative-question-with_skill",
+    "summary":  {
+                    "pass_rate":  1,
+                    "total":  4,
+                    "failed":  0,
+                    "passed":  4
+                },
+    "eval_name":  "eval-15-negative-question"
+}
